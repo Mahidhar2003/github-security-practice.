@@ -1,4 +1,4 @@
-
+// Testing GitHub CodeQL security scanning
 const express = require("express");
 const mysql = require("mysql");
 
